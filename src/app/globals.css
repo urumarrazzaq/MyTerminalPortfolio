@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 8%;
+    --foreground: 130 100% 50%;
+    --card: 0 0% 8%;
+    --card-foreground: 130 100% 50%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 130 100% 50%;
+    --primary: 130 100% 50%;
+    --primary-foreground: 0 0% 8%;
+    --secondary: 0 0% 14%;
+    --secondary-foreground: 130 100% 50%;
+    --muted: 0 0% 14%;
+    --muted-foreground: 0 0% 40%;
+    --accent: 0 0% 14%;
+    --accent-foreground: 130 100% 50%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14%;
+    --input: 0 0% 14%;
+    --ring: 130 100% 50%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 8%;
+    --foreground: 130 100% 50%;
+    --card: 0 0% 8%;
+    --card-foreground: 130 100% 50%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 130 100% 50%;
+    --primary: 130 100% 50%;
+    --primary-foreground: 0 0% 8%;
+    --secondary: 0 0% 14%;
+    --secondary-foreground: 130 100% 50%;
+    --muted: 0 0% 14%;
+    --muted-foreground: 0 0% 40%;
+    --accent: 0 0% 14%;
+    --accent-foreground: 130 100% 50%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14%;
+    --input: 0 0% 14%;
+    --ring: 130 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply scroll-smooth;
+  }
+  ::selection {
+    background: hsl(var(--foreground));
+    color: hsl(var(--background));
+    text-shadow: none;
+  }
+  .text-destructive {
+    color: hsl(var(--destructive));
+    text-shadow: none !important;
+  }
+}
+
+.caret {
+    display: inline-block;
+    background: hsl(var(--foreground));
+    width: 10px;
+    height: 1.2rem;
+    animation: blink 1s infinite;
+    box-shadow: 0 0 5px hsl(var(--primary)), 0 0 10px hsl(var(--primary));
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
